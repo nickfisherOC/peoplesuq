@@ -18,6 +18,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "jason-holt-recovery-at-christmas",
+    title: "Jason Holt on staying in recovery through Christmas",
+    kind: "Recovery",
+    date: "2026-12-14",
+    teaser:
+      "Christmas can be one of the hardest times of year in recovery. Jason Holt sits down to talk about getting through the holidays sober, what the season brings up for him, and the things that keep him steady when it would be easier to slip.",
+    image: {
+      src: "/images/story-jason-holt-recovery.jpg",
+      alt: "Jason Holt on staying in recovery through Christmas",
+    },
+    issues: ["addiction-recovery"],
+    format: "watch",
+    youtubeId: "Va8LhM6dVdw",
+  },
+  {
     slug: "kerry-on-addiction-and-willpower",
     title: "Can't you just quit? Kerry on addiction and willpower",
     kind: "Recovery",
