@@ -18,6 +18,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "nick-11-days-of-christmas-spirit",
+    title: "Nick on 11 Days of Christmas Spirit",
+    kind: "Press Release",
+    date: "2026-12-16",
+    teaser:
+      "People Suq is marking the season with 11 Days of Christmas Spirit. Nick shares what the series is about and why a bit of spirit, shared out loud, can go a long way this time of year.",
+    image: {
+      src: "/images/story-nick-fisher-podcast.jpg",
+      alt: "Nick on 11 Days of Christmas Spirit",
+    },
+    issues: ["community-second-chances"],
+    format: "watch",
+    youtubeId: "w3QmghSiWDY",
+  },
+  {
     slug: "jason-holt-recovery-at-christmas",
     title: "Jason Holt on staying in recovery through Christmas",
     kind: "Recovery",
