@@ -18,6 +18,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "nick-on-getting-his-life-back",
+    title: "Nick on getting sober and getting his life back",
+    kind: "Recovery",
+    date: "2026-12-16",
+    teaser:
+      "After roughly a decade of addiction, Nick became homeless and spent a few days at the DI downtown in the middle of winter. That was the turning point. Three years sober now, he sits down with Kerry to talk about the internal work it took, getting his kids back in his life, and feeling part of a family again at work.",
+    image: {
+      src: "/images/story-nick-fisher-podcast.jpg",
+      alt: "Nick on getting sober and getting his life back",
+    },
+    issues: ["addiction-recovery", "poverty-homelessness"],
+    format: "watch",
+    youtubeId: "w3QmghSiWDY",
+  },
+  {
     slug: "jason-holt-recovery-at-christmas",
     title: "Jason Holt on staying in recovery through Christmas",
     kind: "Recovery",
