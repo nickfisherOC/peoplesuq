@@ -4,17 +4,13 @@ import type { Story } from "./types";
  * People Suq stories — video-first.
  *
  * Stories are almost entirely video. Each carries a short 2–3 sentence summary
- * (the `teaser`) shown under the player, and a `youtubeId` once the video is
- * published (empty until then → the player shows a "video coming soon" state).
- * Photography is the poster frame. Replace summaries/videos with real content
- * as it's produced.
+ * (the `teaser`) shown under the player, and a `youtubeId` for the published
+ * video. Photography is the poster frame.
  *
- * The first story is real and published (a real `youtubeId`, no placeholder
- * flag), so it is indexable and included in the sitemap. The rest are
- * demo/scaffold stories, marked `isPlaceholder: true`: they stay live and
- * crawlable but carry a `noindex` and are kept out of the sitemap (see
- * sitemap.ts and stories/[slug]/page.tsx) until replaced with real, published
- * stories. Clear the flag and add the video once a story is real.
+ * Every story here is real and published (a real `youtubeId`, no placeholder
+ * flag), so each is indexable and included in the sitemap. New stories lead
+ * the page by date — the newest becomes the featured story (see
+ * storiesByNewest below).
  */
 export const stories: Story[] = [
   {
@@ -76,66 +72,6 @@ export const stories: Story[] = [
     issues: ["addiction-recovery"],
     format: "watch",
     youtubeId: "fGVrhqe3uwQ",
-  },
-  {
-    slug: "placeholder-community-profile",
-    title: "The people behind the kitchen",
-    kind: "Community",
-    date: "2025-12-22",
-    teaser:
-      "Behind every hot meal is a crew who show up before dawn and stay long after the plates are cleared. We spend time with the volunteers keeping a community kitchen running and feeding neighbours with dignity.",
-    image: { src: "/images/kitchen-1.jpg", alt: "Volunteers behind a community kitchen" },
-    issues: ["food-insecurity", "community-second-chances"],
-    format: "watch",
-    isPlaceholder: true,
-  },
-  {
-    slug: "placeholder-second-chance",
-    title: "Starting over, out loud",
-    kind: "Second Chances",
-    date: "2025-12-10",
-    teaser:
-      "What does it look like to rebuild your life in the open, with no hiding and no shame? One person shares their fresh start after a hard chapter, and why saying it out loud made all the difference.",
-    image: { src: "/images/person-story-1.jpg", alt: "Portrait accompanying a second-chance story" },
-    issues: ["community-second-chances"],
-    format: "watch",
-    isPlaceholder: true,
-  },
-  {
-    slug: "placeholder-mental-health-interview",
-    title: "What helped, in their words",
-    kind: "Interview",
-    date: "2025-11-28",
-    teaser:
-      "No clichés, no textbook answers. Just an honest account of living with anxiety and what actually helped. A short, straight-talking conversation about finding support that works.",
-    image: { src: "/images/person-story-5.jpg", alt: "Portrait accompanying a mental-health interview" },
-    issues: ["mental-health", "treatment-support"],
-    format: "watch",
-    isPlaceholder: true,
-  },
-  {
-    slug: "placeholder-housing-story",
-    title: "A room of one's own",
-    kind: "Community",
-    date: "2025-11-14",
-    teaser:
-      "Stable housing changes everything, but the path there is rarely simple. We follow one journey from the street to a place to call home, and the moment a key finally turned in the lock.",
-    image: { src: "/images/homeless-2.jpg", alt: "A path from the street to stable housing" },
-    issues: ["poverty-homelessness", "treatment-support"],
-    format: "watch",
-    isPlaceholder: true,
-  },
-  {
-    slug: "placeholder-org-spotlight",
-    title: "The organization doing the quiet work",
-    kind: "Organization",
-    date: "2025-10-30",
-    teaser:
-      "Some of the most important community work happens without applause. We spotlight an organization quietly changing lives every day, and the people making it happen.",
-    image: { src: "/images/community-2.jpg", alt: "An organization doing the quiet work in the community" },
-    issues: ["treatment-support", "community-second-chances"],
-    format: "watch",
-    isPlaceholder: true,
   },
 ];
 
