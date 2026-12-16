@@ -18,6 +18,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "krzysztof-on-recovery-and-purpose",
+    title: "Krzysztof on recovery and finding purpose behind the camera",
+    kind: "Recovery",
+    date: "2026-12-16",
+    teaser:
+      "Krzysztof came through his own addiction and now leads the audio, video and digital side of People Suq. In this conversation he talks about recovery, the work of rebuilding a life, and why he puts his energy into telling stories that break stigma and give people hope.",
+    image: {
+      src: "/images/story-krzysztof.jpg",
+      alt: "Krzysztof on recovery and finding purpose behind the camera",
+    },
+    issues: ["addiction-recovery"],
+    format: "watch",
+    youtubeId: "esOu6eG_PhY",
+  },
+  {
     slug: "nick-on-getting-his-life-back",
     title: "Nick on getting sober and getting his life back",
     kind: "Recovery",
