@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "sebastian-on-family-after-loss",
+    title: "Sebastian on family, loss, and getting everyone together",
+    kind: "Community",
+    date: "2026-12-18",
+    teaser:
+      "Kerry sits down with Sebastian from the People Suq media team to talk about what Christmas spirit means to him. After a lot of loss in his family, he's found that getting everyone together takes real effort, and that effort is what makes the day matter. For Sebastian it comes down to family: \"everybody that can be here is here. That's all that matters.\"",
+    image: {
+      src: "/images/story-sebastian.jpg",
+      alt: "Sebastian on family, loss, and getting everyone together",
+    },
+    issues: ["community-second-chances"],
+    format: "watch",
+    youtubeId: "qjGK600CcU0",
+  },
+  {
     slug: "justin-on-getting-closer-to-family",
     title: "Justin on moving away and getting closer to his family",
     kind: "Mental Health",
