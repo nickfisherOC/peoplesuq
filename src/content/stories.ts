@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "justin-on-getting-closer-to-family",
+    title: "Justin on moving away and getting closer to his family",
+    kind: "Mental Health",
+    date: "2026-12-17",
+    teaser:
+      "About four years ago Justin moved to Vancouver and spent his first Christmas away from family while starting a job he didn't like, and it took a real toll on him mentally. Being away showed him how much he'd taken time with family for granted, and it made it easier for someone fairly quiet to open up and reach out. For Justin, Christmas spirit comes down to connection and the people around you.",
+    image: {
+      src: "/images/story-justin.jpg",
+      alt: "Justin on moving away and getting closer to his family",
+    },
+    issues: ["mental-health"],
+    format: "watch",
+    youtubeId: "9qxU8AxNdeA",
+  },
+  {
     slug: "krzysztof-on-recovery-and-purpose",
     title: "Krzysztof on recovery and finding purpose behind the camera",
     kind: "Recovery",
