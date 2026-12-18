@@ -9,10 +9,16 @@ import type { Story } from "@/content/types";
  * 16:9 video thumbnail (play button + VIDEO) beside the title and summary.
  * Faces are kept via focus="top" so portraits aren't cropped at the head.
  */
-export default function FeaturedStory({ story }: { story: Story }) {
+export default function FeaturedStory({
+  story,
+  eyebrow = "Featured Story",
+}: {
+  story: Story;
+  eyebrow?: string;
+}) {
   return (
     <div>
-      <Eyebrow className="mb-5">Featured Story</Eyebrow>
+      <Eyebrow className="mb-5">{eyebrow}</Eyebrow>
       <article className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
         {/* Video thumbnail */}
         <Link
