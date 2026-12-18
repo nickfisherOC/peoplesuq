@@ -4,7 +4,7 @@ import Link from "next/link";
 import Hero from "@/components/home/Hero";
 import Section from "@/components/Section";
 import Button from "@/components/Button";
-import FeaturedEpisode from "@/components/FeaturedEpisode";
+import FeaturedStory from "@/components/FeaturedStory";
 import ShareStoryButton from "@/components/story-form/ShareStoryButton";
 import { SectionHeading, Eyebrow } from "@/components/ui";
 import IssueCard from "@/components/cards/IssueCard";
@@ -12,7 +12,6 @@ import StoryCard from "@/components/cards/StoryCard";
 import ProductCard from "@/components/cards/ProductCard";
 import CampaignVideoSection from "@/components/campaign/CampaignVideoSection";
 import { issues } from "@/content/issues";
-import { latestEpisode } from "@/content/episodes";
 import { storiesByNewest } from "@/content/stories";
 import { featuredCampaignVideos } from "@/content/campaignVideos";
 import { getMerch } from "@/lib/merch";
@@ -27,7 +26,8 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const featuredStories = storiesByNewest.slice(0, 3);
+  const [latestStory, ...remainingStories] = storiesByNewest;
+  const featuredStories = remainingStories.slice(0, 3);
   const { products: featuredProducts } = await getMerch(4);
 
   return (
@@ -77,9 +77,9 @@ export default async function HomePage() {
         </div>
       </Section>
 
-      {/* 3. Latest podcast episode */}
+      {/* 3. Latest release */}
       <Section tone="ink">
-        <FeaturedEpisode episode={latestEpisode} />
+        <FeaturedStory story={latestStory} eyebrow="Latest release" />
       </Section>
 
       {/* 4. Issues we talk about */}
