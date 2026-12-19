@@ -26,7 +26,7 @@ export const stories: Story[] = [
     },
     issues: ["community-second-chances"],
     format: "watch",
-    youtubeId: "qjGK600CcU0",
+    youtubeId: "tBCwWzVfXGM",
   },
   {
     slug: "justin-on-getting-closer-to-family",
@@ -41,7 +41,7 @@ export const stories: Story[] = [
     },
     issues: ["mental-health"],
     format: "watch",
-    youtubeId: "9qxU8AxNdeA",
+    youtubeId: "YqWQ3NQ4cqM",
   },
   {
     slug: "krzysztof-on-recovery-and-purpose",
@@ -56,7 +56,7 @@ export const stories: Story[] = [
     },
     issues: ["addiction-recovery"],
     format: "watch",
-    youtubeId: "esOu6eG_PhY",
+    youtubeId: "3az-cjTN0QY",
   },
   {
     slug: "nick-on-getting-his-life-back",
@@ -71,7 +71,7 @@ export const stories: Story[] = [
     },
     issues: ["addiction-recovery", "poverty-homelessness"],
     format: "watch",
-    youtubeId: "w3QmghSiWDY",
+    youtubeId: "oibM_NP11MU",
   },
   {
     slug: "jason-holt-recovery-at-christmas",
@@ -86,7 +86,7 @@ export const stories: Story[] = [
     },
     issues: ["addiction-recovery"],
     format: "watch",
-    youtubeId: "Va8LhM6dVdw",
+    youtubeId: "GCyrmnktoJ4",
   },
   {
     slug: "kerry-on-addiction-and-willpower",
