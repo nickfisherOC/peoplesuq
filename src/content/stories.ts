@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "kerry-on-presence-and-connection",
+    title: "Kerry on presence, connection, and Christmas in recovery",
+    kind: "Recovery",
+    date: "2026-12-19",
+    teaser:
+      "Approaching 25 years clean and sober, Kerry sits down with Krzysztof to talk about how Christmas used to look for her, from the years she stayed away from family to running herself ragged making sure everyone else was taken care of. These days she's learning to give back without giving herself away, and to sit with whatever comes up, good or bad: \"Feelings are fleeting and they change on a dime.\" For Kerry, Christmas spirit comes down to connection, being present, and bringing people together.",
+    image: {
+      src: "/images/story-kerry-presence.jpg",
+      alt: "Kerry on presence, connection, and Christmas in recovery",
+    },
+    issues: ["addiction-recovery", "mental-health"],
+    format: "watch",
+    youtubeId: "KhVQO9qzpZ4",
+  },
+  {
     slug: "sebastian-on-family-after-loss",
     title: "Sebastian on family, loss, and getting everyone together",
     kind: "Community",
