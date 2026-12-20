@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "nik-on-grief-and-hope",
+    title: "Nik on grief, hope, and getting through Christmas",
+    kind: "Mental Health",
+    date: "2026-12-20",
+    teaser:
+      "Kerry sits down with Nik, who prints the hoodies and t-shirts at SUQ Media and has been part of her family since he was two. Christmas has been hard for him: he grew up in foster care and lost his grandpa, a big Christmas person, to cancer on December 21 when he was seven or eight. Every year Nik and his family bring out his grandpa's nutcrackers and add a new one, often a Calgary Flames one. His message for anyone struggling this season: \"There's always somebody to reach out to no matter what.\"",
+    image: {
+      src: "/images/story-nik.jpg",
+      alt: "Nik on grief, hope, and getting through Christmas",
+    },
+    issues: ["mental-health"],
+    format: "watch",
+    youtubeId: "9yJ1UyKfUZw",
+  },
+  {
     slug: "kerry-on-presence-and-connection",
     title: "Kerry on presence, connection, and Christmas in recovery",
     kind: "Recovery",
