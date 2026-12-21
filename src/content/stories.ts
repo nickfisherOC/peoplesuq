@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "eric-on-the-mustard-seed",
+    title: "Eric on The Mustard Seed and meeting people where they are",
+    kind: "Community",
+    date: "2026-12-21",
+    teaser:
+      "Kerry sits down with Eric, a Community Supervisor at The Mustard Seed in downtown Calgary. He spent nine and a half years as a pastor, then brought his youth group to volunteer and saw needs met and real relationships start, which pulled him to the front lines full time. He grew up around it too, from getting snow boots for Christmas at eight to watching his parents invite people off the street into their home. For Eric, Christmas spirit is about lending a helping hand and meeting people where they're at.",
+    image: {
+      src: "/images/story-eric.jpg",
+      alt: "Eric on The Mustard Seed and meeting people where they are",
+    },
+    issues: ["poverty-homelessness", "community-second-chances"],
+    format: "watch",
+    youtubeId: "ubGN7DhRW-o",
+  },
+  {
     slug: "nik-on-grief-and-hope",
     title: "Nik on grief, hope, and getting through Christmas",
     kind: "Mental Health",
