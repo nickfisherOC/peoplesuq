@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "ron-on-making-a-difference",
+    title: "Ron on kindness and making a difference",
+    kind: "Community",
+    date: "2026-12-22",
+    teaser:
+      "Kerry sits down with Ron from The Extraordinaires, who came out to volunteer at The Mustard Seed and the WINS Flames Alumni toy drop-off. He shares a story from his grandpa's funeral in 2022, when people he had never met stood up to thank his grandparents for quietly putting together Christmas boxes of food and clothing for families in need in Slave Lake, Alberta. When a coach once asked Ron his purpose, he kept it simple: \"I want to make a significant difference in the world.\" His reminder for the season is just as plain: be kind, slow to judge, and do what you can.",
+    image: {
+      src: "/images/story-ron.jpg",
+      alt: "Ron on kindness and making a difference",
+    },
+    issues: ["community-second-chances", "poverty-homelessness"],
+    format: "watch",
+    youtubeId: "01CQxP83UTU",
+  },
+  {
     slug: "eric-on-the-mustard-seed",
     title: "Eric on The Mustard Seed and meeting people where they are",
     kind: "Community",
