@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "danisha-on-giving-back",
+    title: "Danisha on giving back at Christmas",
+    kind: "Community",
+    date: "2026-12-23",
+    teaser:
+      "Kerry sits down with Danisha, VP of External Relations for WINS. She grew up in poverty, raised by a single mom, without the tree or the presents, and remembers the hampers that would arrive at their door on Christmas Eve from their neighbours and community. Now a mom of two, she's teaching her kids the spirit of giving, from collecting mittens and toques to hang on the trees at Central Memorial Park to letting her daughter pick two toys for herself and two for someone else. At the WINS holiday gift room, she loves that families get to come in and choose what they want and need: \"They just know that mom's coming home with a wrapped present for their child. And that's all that matters.\"",
+    image: {
+      src: "/images/story-danisha.jpg",
+      alt: "Danisha on giving back at Christmas",
+    },
+    issues: ["poverty-homelessness", "community-second-chances"],
+    format: "watch",
+    youtubeId: "Y-ZY_vCUlGk",
+  },
+  {
     slug: "ron-on-making-a-difference",
     title: "Ron on kindness and making a difference",
     kind: "Community",
