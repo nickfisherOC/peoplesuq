@@ -14,6 +14,21 @@ import type { Story } from "./types";
  */
 export const stories: Story[] = [
   {
+    slug: "karen-on-taking-care-of-one-another",
+    title: "Karen on time together and taking care of one another",
+    kind: "Community",
+    date: "2026-12-24",
+    teaser:
+      "In the final episode of the 11 Days of Christmas Spirit, Kerry sits down with Karen from WINS. She grew up in a big family where Christmas was never about the gifts but about the long dinners and the time together, and after years of family moving away, they're slowly coming back around her. It's been a hard couple of weeks for Karen, but days at the holiday gift room, with volunteers and teams pitching in, remind her what the season is really about: \"It makes me know that Calgarians are here to take care of one another.\" She also shares the heart of WINS, which runs on donated goods and helped 24,000 people last year, with over half its team having come through its own community programs.",
+    image: {
+      src: "/images/story-karen.jpg",
+      alt: "Karen on time together and taking care of one another",
+    },
+    issues: ["community-second-chances", "poverty-homelessness"],
+    format: "watch",
+    youtubeId: "P0yvqw6v4mo",
+  },
+  {
     slug: "danisha-on-giving-back",
     title: "Danisha on giving back at Christmas",
     kind: "Community",
